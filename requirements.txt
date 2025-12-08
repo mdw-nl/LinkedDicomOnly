@@ -18,7 +18,7 @@ numpy==1.26.0
 opencv-python==4.8.0.76
 packaging==23.1
 pandas==2.1.0
-Pillow==10.0.1
+Pillow>=10.3.0
 platipy==0.7.0
 pydicom==2.4.3
 pynetdicom==2.0.2
