@@ -34,5 +34,5 @@ six==1.16.0
 SPARQLWrapper==2.0.0
 tifffile==2023.9.18
 tzdata==2023.3
-urllib3==2.0.4
+urllib3==2.6.0
 scipy
