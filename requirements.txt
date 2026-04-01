@@ -20,7 +20,7 @@ packaging==23.1
 pandas==2.1.0
 Pillow>=10.3.0
 platipy==0.7.0
-pydicom==2.4.3
+pydicom==2.4.5
 pynetdicom==2.0.2
 pyparsing==3.1.1
 python-dateutil==2.8.2
